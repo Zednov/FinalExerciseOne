@@ -1,0 +1,14 @@
+/Users/macbook02019/RiderProjects/FinalExerciseOne/FinalExerciseOne/obj/Debug/net8.0/FinalExerciseOne.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macbook02019/RiderProjects/FinalExerciseOne/FinalExerciseOne/obj/Debug/net8.0/FinalExerciseOne.AssemblyInfoInputs.cache
+/Users/macbook02019/RiderProjects/FinalExerciseOne/FinalExerciseOne/obj/Debug/net8.0/FinalExerciseOne.AssemblyInfo.cs
+/Users/macbook02019/RiderProjects/FinalExerciseOne/FinalExerciseOne/obj/Debug/net8.0/FinalExerciseOne.csproj.CoreCompileInputs.cache
+/Users/macbook02019/RiderProjects/FinalExerciseOne/FinalExerciseOne/bin/Debug/net8.0/FinalExerciseOne
+/Users/macbook02019/RiderProjects/FinalExerciseOne/FinalExerciseOne/bin/Debug/net8.0/FinalExerciseOne.deps.json
+/Users/macbook02019/RiderProjects/FinalExerciseOne/FinalExerciseOne/bin/Debug/net8.0/FinalExerciseOne.runtimeconfig.json
+/Users/macbook02019/RiderProjects/FinalExerciseOne/FinalExerciseOne/bin/Debug/net8.0/FinalExerciseOne.dll
+/Users/macbook02019/RiderProjects/FinalExerciseOne/FinalExerciseOne/bin/Debug/net8.0/FinalExerciseOne.pdb
+/Users/macbook02019/RiderProjects/FinalExerciseOne/FinalExerciseOne/obj/Debug/net8.0/FinalExerciseOne.dll
+/Users/macbook02019/RiderProjects/FinalExerciseOne/FinalExerciseOne/obj/Debug/net8.0/refint/FinalExerciseOne.dll
+/Users/macbook02019/RiderProjects/FinalExerciseOne/FinalExerciseOne/obj/Debug/net8.0/FinalExerciseOne.pdb
+/Users/macbook02019/RiderProjects/FinalExerciseOne/FinalExerciseOne/obj/Debug/net8.0/FinalExerciseOne.genruntimeconfig.cache
+/Users/macbook02019/RiderProjects/FinalExerciseOne/FinalExerciseOne/obj/Debug/net8.0/ref/FinalExerciseOne.dll
